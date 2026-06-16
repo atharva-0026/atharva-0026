@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hey, I'm Atharva 👋
 
-<!--
-**atharva-0026/atharva-0026** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+3rd year Software Engineering @ VIT Pune
 
-Here are some ideas to get you started:
+**Currently:** SDE Intern @ EKA Mobility (EV telemetry dashboards)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Research:** 2x IEEE published — GNN-based AML detection, Biometric Authentication
+
+**Building:** [Aegis](https://github.com/atharva-0026/aegis-aml) — AML compliance platform with GNN risk scoring + RAG-generated SAR narratives
+
+**Stack:** Python · FastAPI · Streamlit · LangChain · React · PostgreSQL
+
+📧 atharva.gilbile@gmail.com
