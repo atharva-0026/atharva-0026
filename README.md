@@ -1,26 +1,32 @@
-<h1 align="center">Hey, I'm Atharva 👋</h1>
+<div align="center">
 
-<p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=2ECC71&center=true&vCenter=true&width=600&lines=3rd+Year+SWE+%40+VIT+Pune;Building+Aegis+-+AML+Risk+Platform;GNN+%2B+RAG+%2B+FastAPI+%2B+React" alt="typing-svg" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2ECC71,100:1A1A2E&height=180&section=header&text=Atharva%20Gilbile&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20%40%20VIT%20Pune&descAlignY=58&descSize=16" width="100%"/>
 
-<p align="center">
-<img src="https://img.shields.io/badge/IEEE%20Published-2x-blue?style=for-the-badge" />
-<img src="https://img.shields.io/badge/VIT%20Pune-Software%20Engineering-orange?style=for-the-badge" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&pause=1200&color=2ECC71&center=true&vCenter=true&width=500&lines=Building+Aegis+%E2%80%94+AML+Risk+Platform;GNN+%2B+RAG+%2B+FastAPI+%2B+React;Ex-SDE+Intern+%40+EKA+Mobility" />
 
-Ex-SDE Intern @ EKA Mobility · Building **[Aegis](https://aegis-aml.streamlit.app)** — GNN + RAG powered AML compliance platform
+<br>
 
-**Stack:** Python · FastAPI · Streamlit · LangChain · React · PostgreSQL
+<img src="https://img.shields.io/badge/IEEE-2x%20Published-1A1A2E?style=flat-square&labelColor=2ECC71" />
+<img src="https://img.shields.io/badge/VIT%20Pune-SWE-1A1A2E?style=flat-square&labelColor=2ECC71" />
 
-<p align="left">
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=atharva-0026&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=atharva-0026&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<br><br>
 
-📫 <a href="mailto:atharva.gilbile@gmail.com">atharva.gilbile@gmail.com</a> &nbsp;|&nbsp; 🔗 <a href="https://linkedin.com/in/atharvagilbile">LinkedIn</a>
+**[Aegis](https://aegis-aml.streamlit.app)** · AML compliance platform — GNN risk scoring + RAG-generated SAR narratives
 
-<p align="left">
-📫 <a href="mailto:atharva.gilbile@gmail.com">atharva.gilbile@gmail.com</a> &nbsp;|&nbsp;
-🔗 <a href="https://linkedin.com/in/atharvagilbile">LinkedIn</a>
-</p>
+<br>
+
+<img src="https://skillicons.dev/icons?i=py,fastapi,react,postgres,docker,git&theme=dark" />
+
+<br><br>
+
+<img src="https://github-readme-stats.vercel.app/api?username=atharva-0026&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=2ECC71&icon_color=2ECC71&text_color=c9d1d9&count_private=true" height="150"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=atharva-0026&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=2ECC71&text_color=c9d1d9" height="150"/>
+
+<br>
+
+<a href="mailto:atharva.gilbile@gmail.com"><img src="https://img.shields.io/badge/Email-2ECC71?style=flat-square&logo=gmail&logoColor=white" /></a>
+<a href="https://linkedin.com/in/atharvagilbile"><img src="https://img.shields.io/badge/LinkedIn-2ECC71?style=flat-square&logo=linkedin&logoColor=white" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A2E,100:2ECC71&height=80&section=footer" width="100%"/>
+
+</div>
